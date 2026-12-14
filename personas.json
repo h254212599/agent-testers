@@ -214,5 +214,14 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "xiaoyu",
+    "platform": "web",
+    "profile": "学生，22 岁，手机重度用户，玩过不少挂机小游戏，耐心一般，手指粗，竖屏握机。",
+    "goal": "搞懂这个游戏怎么玩：翻硬币赚钱、买硬币雇助手、把技能树和设置都打开看一遍，报告一切卡住、看不懂、按钮不好点的地方。",
+    "locale": "zh-CN",
+    "geo": [39.9042, 116.4074],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light"}
   }
 ]
